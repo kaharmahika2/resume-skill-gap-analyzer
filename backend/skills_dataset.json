@@ -1,0 +1,7 @@
+{
+  "Languages": ["Python", "JavaScript", "TypeScript", "Java", "C++", "Go", "Rust", "SQL", "HTML", "CSS"],
+  "Frameworks": ["React", "Node.js", "Express", "FastAPI", "Flask", "Django", "Spring Boot", "Next.js"],
+  "Cloud & DevOps": ["AWS", "Docker", "Kubernetes", "Git", "CI/CD", "Terraform", "Linux", "GCP"],
+  "Data & AI": ["Pandas", "NumPy", "Scikit-Learn", "TensorFlow", "PyTorch", "NLP", "Machine Learning", "spaCy"],
+  "Databases": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch"]
+}
